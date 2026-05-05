@@ -1,0 +1,54 @@
+# ===== ROOT =====
+
+node_modules/
+.env
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== OS FILES =====
+.vscode
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+
+.vscode/
+.idea/
+
+# ===== BUILD / CACHE =====
+
+dist/
+build/
+out/
+.cache/
+coverage/
+
+# ===== BACKEND =====
+
+backend/node_modules/
+backend/.env
+backend/dist/
+backend/build/
+
+# ===== FRONTEND (ninja-parkour) =====
+
+ninja-parkour/node_modules/
+ninja-parkour/.next/
+ninja-parkour/out/
+ninja-parkour/build/
+ninja-parkour/.env
+ninja-parkour/.env.local
+
+# ===== TYPESCRIPT =====
+
+*.tsbuildinfo
+
+# ===== TEMP =====
+
+tmp/
+temp/
